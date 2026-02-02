@@ -35,7 +35,8 @@ Page({
   },
 
   onShow() {
-    // 页面显示时的操作
+    // 页面显示时再次初始化游戏区域大小
+    this.initGameArea();
   },
 
   onUnload() {
