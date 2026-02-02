@@ -1,0 +1,136 @@
+/* 2048.wxss */
+.page {
+  background-color: #faf8ef;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  padding: 20rpx;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.game-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+  padding: 15rpx;
+  background-color: #faf8ef;
+}
+
+.game-title {
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #776e65;
+}
+
+.game-score {
+  font-size: 24rpx;
+  color: #ffffff;
+  background-color: #776e65;
+  padding: 10rpx 15rpx;
+  border-radius: 5rpx;
+}
+
+.game-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20rpx;
+}
+
+.game-area {
+  position: relative;
+  width: 340rpx;
+  height: 340rpx;
+  background-color: #bbada0;
+  border-radius: 10rpx;
+  padding: 15rpx;
+}
+
+.game-grid {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.grid-cell {
+  position: absolute;
+  background-color: rgba(238, 228, 218, 0.35);
+  border-radius: 5rpx;
+}
+
+.number-tile {
+  position: absolute;
+  border-radius: 5rpx;
+  transition: all 0.2s ease;
+}
+
+.game-controls {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20rpx;
+}
+
+.control-btn {
+  flex: 1;
+  margin: 0 10rpx;
+  padding: 15rpx;
+  font-size: 24rpx;
+  border-radius: 5rpx;
+}
+
+.game-instructions {
+  padding: 20rpx;
+  background-color: #faf8ef;
+  border-radius: 10rpx;
+}
+
+.instructions-title {
+  font-size: 28rpx;
+  font-weight: bold;
+  margin-bottom: 10rpx;
+  display: block;
+  color: #776e65;
+}
+
+.instructions-text {
+  font-size: 24rpx;
+  line-height: 1.5;
+  color: #776e65;
+  display: block;
+}
+
+/* 响应式设计 */
+@media (max-width: 768rpx) {
+  .game-area {
+    width: 280rpx;
+    height: 280rpx;
+  }
+  
+  .game-area .grid-cell {
+    width: 55rpx;
+    height: 55rpx;
+  }
+  
+  .game-area .number-tile {
+    width: 55rpx;
+    height: 55rpx;
+  }
+  
+  .game-title {
+    font-size: 36rpx;
+  }
+  
+  .game-score {
+    font-size: 20rpx;
+  }
+  
+  .control-btn {
+    font-size: 20rpx;
+    padding: 12rpx;
+  }
+}

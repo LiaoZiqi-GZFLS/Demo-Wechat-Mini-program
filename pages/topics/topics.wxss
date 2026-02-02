@@ -1,0 +1,72 @@
+/**topics.wxss**/
+.container {
+  padding: 20rpx;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.page-header {
+  margin-bottom: 30rpx;
+}
+
+.page-title {
+  font-size: 36rpx;
+  font-weight: bold;
+  display: block;
+}
+
+.content {
+  flex: 1;
+}
+
+.content-title {
+  font-size: 28rpx;
+  margin-bottom: 20rpx;
+  display: block;
+}
+
+.topics-list {
+  margin-bottom: 30rpx;
+}
+
+.topic-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15rpx;
+  border-bottom: 1rpx solid #eee;
+}
+
+.topic-info {
+  flex: 1;
+}
+
+.topic-name {
+  font-size: 24rpx;
+  font-weight: bold;
+}
+
+.topic-actions {
+  margin-left: 20rpx;
+}
+
+.delete-btn {
+  font-size: 20rpx;
+  color: #dc3545;
+}
+
+.no-topics {
+  padding: 20rpx;
+  text-align: center;
+  color: #666;
+}
+
+.add-topic {
+  margin-top: 20rpx;
+}
+
+.add-topic button {
+  width: 100%;
+}

@@ -1,0 +1,13 @@
+<!--index.wxml-->
+<scroll-view class="scrollarea" scroll-y type="list">
+  <view class="container">
+    <view class="jumbotron">
+      <text class="display-3">Track your data.</text>
+      <text class="lead">Controller Logs helps Controller store and analyse your data.</text>
+      <button class="btn btn-lg btn-primary" bindtap="goToStart">Start >></button>
+    </view>
+    <view class="content">
+      <text>Learning Logs helps Controller monitor user data.</text>
+    </view>
+  </view>
+</scroll-view>

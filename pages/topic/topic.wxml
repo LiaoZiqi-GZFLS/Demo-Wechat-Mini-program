@@ -1,0 +1,37 @@
+<!--topic.wxml-->
+<view class="container">
+  <view class="page-header">
+    <text class="topic-title">{{topicName}}</text>
+  </view>
+
+  <view class="content">
+    <view class="add-entry">
+      <button type="primary" bindtap="navigateToNewEntry">Add new entry</button>
+    </view>
+
+    <view class="entries-list">
+      <block wx:if="{{entries.length > 0}}">
+        <block wx:for="{{entries}}" wx:key="id">
+          <view class="entry-card">
+            <view class="entry-header">
+              <text class="entry-date">{{item.dateAdded}}</text>
+              <view class="entry-actions">
+                <text class="edit-btn" bindtap="navigateToEditEntry" data-id="{{item.id}}">edit</text>
+                <text class="separator">|</text>
+                <text class="delete-btn" bindtap="deleteEntry" data-id="{{item.id}}">delete</text>
+              </view>
+            </view>
+            <view class="entry-body">
+              <text>{{item.text}}</text>
+            </view>
+          </view>
+        </block>
+      </block>
+      <block wx:else>
+        <view class="no-entries">
+          <text>There are no entries for this topic yet.</text>
+        </view>
+      </block>
+    </view>
+  </view>
+</view>

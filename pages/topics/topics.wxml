@@ -1,0 +1,34 @@
+<!--topics.wxml-->
+<view class="container">
+  <view class="page-header">
+    <text class="page-title">Topics</text>
+  </view>
+
+  <view class="content">
+    <text class="content-title">Topics</text>
+
+    <view class="topics-list">
+      <block wx:if="{{topics.length > 0}}">
+        <block wx:for="{{topics}}" wx:key="id">
+          <view class="topic-item">
+            <view class="topic-info">
+              <text class="topic-name" bindtap="navigateToTopic" data-id="{{item.id}}">{{item.name}}</text>
+            </view>
+            <view class="topic-actions">
+              <text class="delete-btn" bindtap="deleteTopic" data-id="{{item.id}}">Delete</text>
+            </view>
+          </view>
+        </block>
+      </block>
+      <block wx:else>
+        <view class="no-topics">
+          <text>No topics have been added yet.</text>
+        </view>
+      </block>
+    </view>
+
+    <view class="add-topic">
+      <button type="primary" bindtap="navigateToNewTopic">Add a new topic</button>
+    </view>
+  </view>
+</view>

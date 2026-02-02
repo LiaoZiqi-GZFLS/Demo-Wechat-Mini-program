@@ -1,0 +1,74 @@
+/**start.wxss**/
+page {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: Helvetica, Arial, sans-serif;
+  min-height: 100vh;
+  color: #fff;
+}
+
+.container {
+  height: 100%;
+}
+
+.game-list-container {
+  max-width: 800rpx;
+  margin: 0 auto;
+  padding: 20rpx;
+}
+
+.game-list-title {
+  text-align: center;
+  margin: 40rpx 0 30rpx 0;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  font-size: 36rpx;
+  display: block;
+}
+
+.game-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250rpx, 1fr));
+  gap: 20rpx;
+  margin-top: 40rpx;
+}
+
+.game-item {
+  background: rgba(255,255,255,0.1);
+  border-radius: 15rpx;
+  padding: 25rpx;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.game-item:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+}
+
+.game-item-title {
+  font-size: 24rpx;
+  margin-bottom: 10rpx;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  display: block;
+}
+
+.game-item-desc {
+  font-size: 16rpx;
+  color: rgba(255,255,255,0.8);
+  display: block;
+}
+
+@media (max-width: 768rpx) {
+  .game-list {
+    grid-template-columns: 1fr;
+  }
+
+  .game-list-title {
+    font-size: 28rpx;
+  }
+
+  .game-item-title {
+    font-size: 20rpx;
+  }
+}

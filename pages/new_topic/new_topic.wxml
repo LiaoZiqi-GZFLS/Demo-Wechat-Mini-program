@@ -1,0 +1,20 @@
+<!--new_topic.wxml-->
+<view class="container">
+  <view class="page-header">
+    <text class="page-title">Add a new topic</text>
+  </view>
+
+  <view class="content">
+    <form bindsubmit="addTopic">
+      <view class="form-group">
+        <text class="form-label">Topic name:</text>
+        <input id="topic_name" name="topic_name" placeholder="Enter a topic name" bindinput="inputChange" value="{{topicName}}" />
+      </view>
+
+      <view class="form-actions">
+        <button type="primary" formType="submit">Add topic</button>
+        <button type="default" bindtap="navigateBack">Cancel</button>
+      </view>
+    </form>
+  </view>
+</view>

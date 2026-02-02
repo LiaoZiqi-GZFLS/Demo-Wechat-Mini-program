@@ -1,0 +1,23 @@
+<!--start.wxml-->
+<view class="container">
+  <view class="game-list-container">
+    <text class="game-list-title">游戏列表</text>
+
+    <view class="game-list">
+      <view class="game-item" bindtap="navigateToGame" data-url="/pages/404errorpage/404errorpage">
+        <text class="game-item-title">404弹弹球</text>
+        <text class="game-item-desc">有趣的平台跳跃游戏</text>
+      </view>
+
+      <view class="game-item" bindtap="navigateToGame" data-url="/pages/snake/snake">
+        <text class="game-item-title">贪吃蛇</text>
+        <text class="game-item-desc">经典贪吃蛇游戏</text>
+      </view>
+
+      <view class="game-item" bindtap="navigateToGame" data-url="/pages/2048/2048">
+        <text class="game-item-title">2048游戏</text>
+        <text class="game-item-desc">流行的数字拼图游戏</text>
+      </view>
+    </view>
+  </view>
+</view>

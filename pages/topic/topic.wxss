@@ -1,0 +1,92 @@
+/**topic.wxss**/
+.container {
+  padding: 20rpx;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.page-header {
+  margin-bottom: 30rpx;
+}
+
+.topic-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  display: block;
+}
+
+.content {
+  flex: 1;
+}
+
+.add-entry {
+  margin-bottom: 30rpx;
+}
+
+.add-entry button {
+  width: 100%;
+}
+
+.entries-list {
+  flex: 1;
+}
+
+.entry-card {
+  background-color: #f8f9fa;
+  border-radius: 10rpx;
+  margin-bottom: 20rpx;
+  box-shadow: 0 2rpx 4rpx rgba(0, 0, 0, 0.1);
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15rpx;
+  border-bottom: 1rpx solid #eee;
+  border-radius: 10rpx 10rpx 0 0;
+  background-color: #fff;
+}
+
+.entry-date {
+  font-size: 20rpx;
+  color: #666;
+}
+
+.entry-actions {
+  display: flex;
+  align-items: center;
+}
+
+.edit-btn {
+  font-size: 20rpx;
+  color: #007bff;
+  margin-right: 10rpx;
+}
+
+.separator {
+  font-size: 20rpx;
+  color: #666;
+  margin: 0 10rpx;
+}
+
+.delete-btn {
+  font-size: 20rpx;
+  color: #dc3545;
+  margin-left: 10rpx;
+}
+
+.entry-body {
+  padding: 15rpx;
+  font-size: 24rpx;
+  line-height: 1.5;
+}
+
+.no-entries {
+  padding: 40rpx;
+  text-align: center;
+  color: #666;
+  font-size: 24rpx;
+}

@@ -1,0 +1,20 @@
+<!--new_entry.wxml-->
+<view class="container">
+  <view class="page-header">
+    <text class="page-title">Add new entry for {{topicName}}</text>
+  </view>
+
+  <view class="content">
+    <form bindsubmit="addEntry">
+      <view class="form-group">
+        <text class="form-label">Entry text:</text>
+        <textarea id="entry_text" name="entry_text" placeholder="Enter your entry text here" bindinput="inputChange" value="{{entryText}}" auto-height />
+      </view>
+
+      <view class="form-actions">
+        <button type="primary" formType="submit">Add entry</button>
+        <button type="default" bindtap="navigateBack">Cancel</button>
+      </view>
+    </form>
+  </view>
+</view>

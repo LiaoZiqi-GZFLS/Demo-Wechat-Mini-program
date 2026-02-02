@@ -1,0 +1,70 @@
+/**index.wxss**/
+page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.scrollarea {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.container {
+  padding: 20rpx;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.jumbotron {
+  background-color: #f8f9fa;
+  padding: 40rpx;
+  border-radius: 10rpx;
+  text-align: center;
+  margin-bottom: 40rpx;
+}
+
+.display-3 {
+  font-size: 48rpx;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  display: block;
+}
+
+.lead {
+  font-size: 28rpx;
+  color: #666;
+  margin-bottom: 30rpx;
+  display: block;
+}
+
+.btn {
+  padding: 15rpx 30rpx;
+  border-radius: 5rpx;
+  font-size: 24rpx;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+  border: none;
+}
+
+.content {
+  flex: 1;
+}
+
+.content text {
+  font-size: 28rpx;
+  margin-bottom: 30rpx;
+  display: block;
+}
+
+.shadow-image {
+  width: 100%;
+  max-width: 400rpx;
+  height: auto;
+  margin-top: 20rpx;
+}

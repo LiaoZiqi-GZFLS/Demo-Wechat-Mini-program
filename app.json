@@ -1,0 +1,45 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/start/start",
+    "pages/404errorpage/404errorpage",
+    "pages/snake/snake",
+    "pages/2048/2048",
+    "pages/topics/topics",
+    "pages/topic/topic",
+    "pages/new_topic/new_topic",
+    "pages/new_entry/new_entry",
+    "pages/edit_entry/edit_entry",
+    "pages/webview/webview",
+    "pages/logs/logs"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "Controller Logs",
+    "navigationBarBackgroundColor": "#ffffff"
+  },
+  "tabBar": {
+    "color": "#666",
+    "selectedColor": "#007bff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "Home"
+      },
+      {
+        "pagePath": "pages/start/start",
+        "text": "Games"
+      },
+      {
+        "pagePath": "pages/topics/topics",
+        "text": "Topics"
+      }
+    ]
+  },
+  "style": "v2",
+  "componentFramework": "glass-easel",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}
